@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div class="container">
+ 
+    <div class="form-box active" id="Login-form">
+        <div class="menu">
+    <ul>
+        <li><a href="Dashboard">Dashboard</a></li>
+        <div class="form-box" id="Dashboard-form">
+        <form action="">
+            <h2>Dashboard</h2>
+            <input type="profile" name="profile" placeholder="profile" required>
+            <a href="#" onclick="showform('Dashboard-form')">Dashboard</a>
+        </form>
+    </div>
+        <li><a href="Task-submission">Task-submission</a></li>
+    </ul>
+    
+ </div>
+        <form action="">
+            <h2>Login</h2>
+            <input type="Email" name="Email" placeholder="Email" required>
+            <input type="Password" name="Password" placeholder="Password" required>
+            <button type="submit" name="Login">Login</button>
+            <p>Don't have an account? <a href="#" onclick="showform('Register-form')">Register</a></p>
+
+        </form>
+    </div>
+     <div class="form-box" id="Register-form">
+        <form action="">
+            <h2>Register</h2>
+            <input type="Name" name="Name" placeholder="Name" required>
+            <input type="Email" name="Email" placeholder="Email" required>
+            <input type="Password" name="Password" placeholder="Password" required>
+            <select name="role" required>
+                <option value="">--Select Role--</option>
+                <option value="user">user</option>
+                <option value="admin">admin</option>
+
+            </select>
+            <button type="submit" name="Register">Register</button>
+            <p>Already have an account? <a href="#" onclick="showform('Login-form')">Login</a></p>
+
+        </form>
+    </div>
+ </div>
+ <script src="script.js"></script>
+</body>
+</html>

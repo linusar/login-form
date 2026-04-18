@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: -o-linear-gradient(to right, blue, red);
+    color: rgba(10, 10, 10, 0.829);
+}
+.container {
+    margin: 0 15px;
+}
+.form-box {
+    width: 100%;
+    max-width: 500px;
+    padding: 50px;
+    background: rgb(212, 212, 224);
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgb(8, 8, 8);
+    display: none;
+}
+.form-box.active {
+    display: block;
+}
+h2 {
+    font-size: 33px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+input, 
+select {
+    width: 100%;
+    padding: 10px;
+    background: white;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+    color: black;
+    margin-bottom: 20px;
+    font-size: 18px;
+    }
+button {
+    width: 100%;
+    padding: 12px;
+    background: blue;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 18px;
+    font-weight: 500;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+button:hover {
+    background: rgb(45, 5, 131);
+}
+p {
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 12px;
+    color: black;
+}
+p a {
+    color: blue;
+    text-decoration: none;
+}
+p a:hover {
+    text-decoration: underline;
+}
+.menu{
+    width: 400px;
+    float: left;
+    height: 70px;
+}
+ul{
+    float: left;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+ul li{
+    list-style: none;
+    margin: 12px;
+    margin-top: 10px;
+    font-size: 18px;
+    
+}
